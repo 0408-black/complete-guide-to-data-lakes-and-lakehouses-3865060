@@ -6,3 +6,4 @@ dagster-cloud
 dagster-dbt
 dagster-webserver
 boto3
+pyserial
